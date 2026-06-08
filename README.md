@@ -1,4 +1,4 @@
-# URL & IP Security Analyzer
+# NetInspect
 
 A comprehensive Python-based command-line tool designed to perform security analysis on URLs and IP addresses. It integrates multiple functionalities including URL encoding detection, IP geolocation, and phishing heuristic analysis with VirusTotal threat intelligence.
 
@@ -28,7 +28,7 @@ A comprehensive Python-based command-line tool designed to perform security anal
 1. **Clone the repository:**
    ```bash
    git clone <your-repository-url>
-   cd security-analyzer-tool
+   cd NetInspect
    ```
 
 2. **Set up a virtual environment (Recommended):**
